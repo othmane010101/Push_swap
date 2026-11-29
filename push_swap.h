@@ -8,5 +8,6 @@ typedef struct s_stack
 }t_stack;
 
 void sa(t_stack **stack_a);
+void sb()t_stack **stack_b);
 
 # endif
