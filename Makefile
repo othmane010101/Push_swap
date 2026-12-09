@@ -1,31 +1,44 @@
+# **************************************************************************** #
+#                                                                              #
+#                                                         :::      ::::::::    #
+#    Makefile                                           :+:      :+:    :+:    #
+#                                                     +:+ +:+         +:+      #
+#    By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+         #
+#                                                 +#+#+#+#+#+   +#+            #
+#    Created: 2026/12/09 10:43:10 by oerrachi          #+#    #+#              #
+#    Updated: 2026/12/09 10:43:17 by oerrachi         ###   ########.fr        #
+#                                                                              #
+# **************************************************************************** #
+
 NAME     = push_swap
 BONUS    = checker
 CC       = cc
 CFLAGS   = -Wall -Wextra -Werror -I includes
+SRC_FILE = src
 
-SRC = src/main.c \
-      src/parse/parse_args.c \
-      src/parse/parse_utils.c \
-      src/parse/parse_error.c \
-      src/stack/stack_init.c \
-      src/stack/stack_utils.c \
-      src/stack/stack_index.c \
-      src/ops/ops_base.c \
-      src/ops/ops_swap.c \
-      src/ops/ops_push.c \
-      src/ops/ops_rotate.c \
-      src/ops/ops_reverse.c \
-      src/algo/disorder.c \
-      src/algo/small.c \
-      src/algo/simple.c \
-      src/algo/medium.c \
-      src/algo/complex.c \
-      src/algo/adaptive.c \
-      src/algo/algo_utils.c \
-      src/bench/bench.c \
-      src/utils/utils_str.c \
-      src/utils/utils_num.c \
-      src/utils/utils_split.c
+SRC = $(SRC_FILE)/main.c \
+      $(SRC_FILE)/parse/parse_args.c \
+      $(SRC_FILE)/parse/parse_utils.c \
+      $(SRC_FILE)/parse/parse_error.c \
+      $(SRC_FILE)/stack/stack_init.c \
+      $(SRC_FILE)/stack/stack_utils.c \
+      $(SRC_FILE)/stack/stack_index.c \
+      $(SRC_FILE)/ops/ops_base.c \
+      $(SRC_FILE)/ops/ops_swap.c \
+      $(SRC_FILE)/ops/ops_push.c \
+      $(SRC_FILE)/ops/ops_rotate.c \
+      $(SRC_FILE)/ops/ops_reverse.c \
+      $(SRC_FILE)/algo/disorder.c \
+      $(SRC_FILE)/algo/small.c \
+      $(SRC_FILE)/algo/simple.c \
+      $(SRC_FILE)/algo/medium.c \
+      $(SRC_FILE)/algo/complex.c \
+      $(SRC_FILE)/algo/adaptive.c \
+      $(SRC_FILE)/algo/algo_utils.c \
+      $(SRC_FILE)/bench/bench.c \
+      $(SRC_FILE)/utils/utils_str.c \
+      $(SRC_FILE)/utils/utils_num.c \
+      $(SRC_FILE)/utils/utils_split.c
 
 BONUS_SRC = src/bonus/checker_bonus.c \
             src/bonus/checker_ops_bonus.c \
