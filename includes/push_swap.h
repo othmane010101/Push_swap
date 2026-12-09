@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: oerrachi <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:20:06 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/09 07:02:39 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:29:13 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@
 # define PUSH_SWAP_H
 
 # include <unistd.h>
+# include <stddef.h>
 # include <stdlib.h>
 # include <limits.h>
 

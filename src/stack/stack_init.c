@@ -3,11 +3,66 @@
 /*                                                        :::      ::::::::   */
 /*   stack_init.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: oerrachi <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 12:59:04 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/09 09:29:28 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:28:33 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "push_swap.h"
+
+void	ctx_init(t_ctx *c)
+{
+	int	i;
+
+	c->a.top = NULL;
+	c->a.size = 0;
+	c->b.top = NULL;
+	c->b.size = 0;
+	i = 0;
+	while (i < 11)
+	{
+		c->counts[i] = 0;
+		i++;
+	}
+	c->bench = 0;
+	c->silent = 0;
+	c->strategy = ADAPTIVE;
+	c->used = ADAPTIVE;
+	c->disorder = 0;
+}
+
+static t_node	*new_node(int value)
+{
+	t_node	*node;
+
+	node = malloc(sizeof(t_node));
+	if (!node)
+		return (NULL);
+	node->value = value;
+	node->index = 0;
+	node->next = NULL;
+	return (node);
+}
+
+void	stack_add_bottom(t_ctx *c, int value, char **tokens)
+{
+	t_node	*node;
+	t_node	*last;
+
+	node = new_node(value);
+	if (!node)
+		error_exit(c, tokens);
+	if (!c->a.top)
+		c->a.top = node;
+	else
+	{
+		last = c->a.top;
+		while (last->next)
+			last = last->next;
+		last->next = node;
+	}
+	c->a.size++;
+}
 
