@@ -6,7 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:20:06 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/10 10:07:58 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/11 18:52:11 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,6 @@
 # define PUSH_SWAP_H
 
 # include <unistd.h>
-# include <stddef.h>
 # include <stdlib.h>
 # include <limits.h>
 
