@@ -6,7 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 18:08:11 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/12 12:59:27 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/13 11:50:44 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@ static void	push_min_to_b(t_ctx *c)
 
 	pos = get_position(&c->a, find_min(&c->a));
 	rotate_a_to_top(c, pos);
+	//if (!is_)
 	pb(c);
 }
 

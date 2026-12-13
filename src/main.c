@@ -12,10 +12,14 @@ static void	run_strategy(t_ctx *c)
 		sort_adaptive(c);
 }
 
+#include <stdio.h>
+
 int	main(int argc, char **argv)
 {
 	t_ctx	c;
+	t_node *last;
 
+	
 	if (argc < 2)
 		return (0);
 	ctx_init(&c);
@@ -30,6 +34,12 @@ int	main(int argc, char **argv)
 	run_strategy(&c);
 	if (c.bench)
 		print_bench(&c);
+	last = c.a.top;
+	while (last)
+	{
+		printf("\n %d \n",last->value);
+		last = last->next;
+	}
 	free_all(&c);
 	return (0);
 }

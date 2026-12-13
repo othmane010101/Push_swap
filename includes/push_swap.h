@@ -6,13 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:20:06 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/13 09:54:29 by oerrachi         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
-/* ************************************************************************** */
-/*                                                                            */
-/*   push_swap.h                                                              */
+/*   Updated: 2026/12/13 14:27:00 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -98,6 +92,7 @@ int		is_sorted(t_stack *s);
 int		find_min(t_stack *s);
 int		find_max(t_stack *s);
 int		get_position(t_stack *s, int index);
+int		is_rotated_sorted(t_stack *s);
 void	stack_index(t_ctx *c);
 void	free_stack(t_stack *s);
 void	free_all(t_ctx *c);
@@ -135,7 +130,6 @@ void	sort_adaptive(t_ctx *c);
 void	rotate_a_to_top(t_ctx *c, int pos);
 void	rotate_b_to_top(t_ctx *c, int pos);
 int		chunk_size(int n);
-int		find_index_pos(t_stack *s, int index);
 
 /* --------------------------------- bench --------------------------------- */
 

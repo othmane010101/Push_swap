@@ -6,7 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 15:14:24 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/09 18:30:31 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/13 14:21:03 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,4 +77,24 @@ int	get_position(t_stack *s, int index)
 		node = node->next;
 	}
 	return (-1);
+}
+
+int	is_rotated_sorted(t_stack *s)
+{
+	t_node	*node;
+	int		descents;
+
+	if (s->size < 2)
+		return (1);
+	descents = 0;
+	node = s->top;
+	while (node->next)
+	{
+		if (node->value > node->next->value)
+			descents++;
+		node = node->next;
+	}
+	if (node->value > s->top->value)
+		descents++;
+	return (descents == 1);
 }
