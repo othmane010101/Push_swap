@@ -1,22 +1,22 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   medium.c                                           :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 13:21:02 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/13 10:01:22 by oerrachi         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   medium.c                                          :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: hait-h-m <marvin@42.fr>                   #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/23 13:21:02 by hait-h-m         #+#    #+#              */
+/*   Updated: 2026/12/16 08:48:10 by hait-h-m        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
- 
+
 static void	push_chunks(t_ctx *c, int chunk)
 {
 	int	pushed;
 	int	index;
- 
+
 	pushed = 0;
 	while (c->a.size > 0)
 	{
@@ -37,11 +37,11 @@ static void	push_chunks(t_ctx *c, int chunk)
 			ra(c);
 	}
 }
- 
+
 static void	pull_back(t_ctx *c)
 {
 	int	pos;
- 
+
 	while (c->b.size > 0)
 	{
 		pos = get_position(&c->b, find_max(&c->b));
@@ -49,7 +49,7 @@ static void	pull_back(t_ctx *c)
 		pa(c);
 	}
 }
- 
+
 void	sort_medium(t_ctx *c)
 {
 	c->used = MEDIUM;
