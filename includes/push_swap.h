@@ -1,21 +1,27 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   push_swap.h                                        :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/23 10:20:06 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/13 14:27:00 by oerrachi         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   push_swap.h                                       :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: hait-h-m <marvin@42.fr>                   #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/11/23 10:20:06 by hait-h-m         #+#    #+#              */
+/*   Updated: 2026/12/16 08:25:30 by hait-h-m        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
+
 # define PUSH_SWAP_H
 
 # include <unistd.h>
 # include <stdlib.h>
 # include <limits.h>
+
+/* ------------------------------ macros ------------------------------- */
+
+# define ZWINA 1
+# define AAYANA -1
 
 /* ------------------------------ structures ------------------------------- */
 
@@ -138,5 +144,13 @@ void	print_percent(double ratio);
 char	*strategy_name(t_strategy s);
 char	*strategy_class(t_strategy s);
 int		total_ops(t_ctx *c);
+
+/* --------------------------------- bonooos ------------------------------- */
+
+void	checker_parse(t_ctx *c, int ac, char **av);
+void	checker_result(t_ctx *ctx);
+int		read_op_line(char *buf);
+void	read_and_exec(t_ctx *c);
+int		exec_op(t_ctx *c, const char *line);
 
 #endif
