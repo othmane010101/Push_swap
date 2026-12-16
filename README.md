@@ -1,4 +1,4 @@
-*This project has been created as part of the 42 curriculum by elle7ya,hait-h-m.*
+*This project has been created as part of the 42 curriculum by ,tahamadat.*
 
 # push_swap
 

@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   checker_read_bonus.c                              :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: hait-h-m <marvin@42.fr>                   #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/12/09 18:09:48 by hait-h-m         #+#    #+#              */
-/*   Updated: 2026/12/16 10:07:57 by hait-h-m        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   checker_read_bonus.c                               :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/09 18:09:48 by hait-h-m          #+#    #+#             */
+/*   Updated: 2026/12/16 14:34:54 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,15 +40,15 @@ int	read_op_line(char *buf)
 void	read_and_exec(t_ctx *c)
 {
 	char	buffer[4];
-	int		elwad3ya;
+	int		status;
 
-	elwad3ya = read_op_line(buffer);
-	while (elwad3ya == ZWINA)
+	status = read_op_line(buffer);
+	while (status == 1)
 	{
 		if (!exec_op(c, buffer))
 			error_exit(c, NULL);
-		elwad3ya = read_op_line(buffer);
+		status = read_op_line(buffer);
 	}
-	if (elwad3ya == AAYANA)
+	if (status == -1)
 		error_exit(c, NULL);
 }
