@@ -6,11 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 11:21:23 by oerrachi          #+#    #+#             */
-<<<<<<< HEAD
-/*   Updated: 2026/12/21 10:36:52 by oerrachi         ###   ########.fr       */
-=======
-/*   Updated: 2026/12/16 08:38:50 by oerrachi         ###   ########.fr       */
->>>>>>> origin/master
+/*   Updated: 2026/12/21 17:01:56 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,11 +31,7 @@ static void	radix_pass(t_ctx *c, int bit, int size)
 	i = 0;
 	while (i < size)
 	{
-<<<<<<< HEAD
-		if (((c->a.top->index >> bit) & 1) == 0) 
-=======
 		if (((c->a.top->index >> bit) & 1) == 0)
->>>>>>> origin/master
 			pb(c);
 		else
 			ra(c);

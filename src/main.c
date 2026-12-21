@@ -6,19 +6,12 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 11:49:24 by hait-h-m          #+#    #+#             */
-<<<<<<< HEAD
-/*   Updated: 2026/12/20 18:04:56 by oerrachi         ###   ########.fr       */
-=======
-/*   Updated: 2026/12/16 14:32:45 by oerrachi         ###   ########.fr       */
->>>>>>> origin/master
+/*   Updated: 2026/12/21 17:01:11 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-<<<<<<< HEAD
 #include <stdio.h>
-=======
->>>>>>> origin/master
 
 static void	run_strategy(t_ctx *c)
 {
@@ -35,12 +28,8 @@ static void	run_strategy(t_ctx *c)
 int	main(int argc, char **argv)
 {
 	t_ctx	c;
-<<<<<<< HEAD
 	t_node	*node;
 	
-=======
-
->>>>>>> origin/master
 	if (argc < 2)
 		return (0);
 	ctx_init(&c);
@@ -55,15 +44,12 @@ int	main(int argc, char **argv)
 	run_strategy(&c);
 	if (c.bench)
 		print_bench(&c);
-<<<<<<< HEAD
 	node = c.a.top;
 	while (node)
 	{
 		printf("%d\n", node->value);
 		node = node->next;
 	}
-=======
->>>>>>> origin/master
 	free_all(&c);
 	return (0);
 }

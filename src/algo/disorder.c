@@ -6,11 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 13:06:37 by oerrachi          #+#    #+#             */
-<<<<<<< HEAD
-/*   Updated: 2026/12/16 17:54:38 by oerrachi         ###   ########.fr       */
-=======
-/*   Updated: 2026/12/16 08:41:22 by oerrachi         ###   ########.fr       */
->>>>>>> origin/master
+/*   Updated: 2026/12/21 17:04:16 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,8 +37,4 @@ double	compute_disorder(t_stack *s)
 	if (total_pairs == 0)
 		return (0.0);
 	return ((double)mistakes / total_pairs);
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> origin/master

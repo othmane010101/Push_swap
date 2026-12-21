@@ -6,11 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 14:37:16 by oerrachi          #+#    #+#             */
-<<<<<<< HEAD
-/*   Updated: 2026/12/21 16:35:46 by oerrachi         ###   ########.fr       */
-=======
-/*   Updated: 2026/12/16 09:47:08 by oerrachi         ###   ########.fr       */
->>>>>>> origin/master
+/*   Updated: 2026/12/21 17:01:24 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,15 +54,6 @@ static void	print_strategy(t_ctx *c)
 {
 	ft_putstr_fd("[bench] strategy: ", 2);
 	ft_putstr_fd(strategy_name(c->strategy), 2);
-<<<<<<< HEAD
-=======
-	if (c->strategy == ADAPTIVE)
-	{
-		ft_putstr_fd(" (", 2);
-		ft_putstr_fd(strategy_name(c->used), 2);
-		ft_putstr_fd(")", 2);
-	}
->>>>>>> origin/master
 	ft_putstr_fd(" / ", 2);
 	ft_putstr_fd(strategy_class(c->used), 2);
 	ft_putstr_fd("\n", 2);
