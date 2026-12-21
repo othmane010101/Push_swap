@@ -6,7 +6,11 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:20:06 by hait-h-m          #+#    #+#             */
+<<<<<<< HEAD
 /*   Updated: 2026/12/18 22:30:23 by oerrachi         ###   ########.fr       */
+=======
+/*   Updated: 2026/12/16 14:35:02 by oerrachi         ###   ########.fr       */
+>>>>>>> origin/master
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +62,11 @@ typedef enum e_strategy
 typedef struct s_ctx
 {
 	t_stack		a;
+<<<<<<< HEAD
 	t_stack		b; 
+=======
+	t_stack		b;
+>>>>>>> origin/master
 	int			counts[11];
 	int			bench;
 	int			silent;
@@ -139,7 +147,11 @@ char	*strategy_name(t_strategy s);
 char	*strategy_class(t_strategy s);
 int		total_ops(t_ctx *c);
 
+<<<<<<< HEAD
 /* --------------------------------- bonus ------------------------------- */
+=======
+/* --------------------------------- bonooos ------------------------------- */
+>>>>>>> origin/master
 
 void	checker_parse(t_ctx *c, int ac, char **av);
 void	checker_result(t_ctx *ctx);
