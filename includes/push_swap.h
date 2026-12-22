@@ -6,7 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 10:20:06 by hait-h-m          #+#    #+#             */
-/*   Updated: 2026/12/21 17:00:02 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/22 15:40:16 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +58,7 @@ typedef enum e_strategy
 typedef struct s_ctx
 {
 	t_stack		a;
-	t_stack		b; 
+	t_stack		b;
 	int			counts[11];
 	int			bench;
 	int			silent;

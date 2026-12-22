@@ -6,7 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/16 11:49:24 by hait-h-m          #+#    #+#             */
-/*   Updated: 2026/12/21 17:10:11 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/22 15:39:41 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ static void	run_strategy(t_ctx *c)
 int	main(int argc, char **argv)
 {
 	t_ctx	c;
-	
+
 	if (argc < 2)
 		return (0);
 	ctx_init(&c);

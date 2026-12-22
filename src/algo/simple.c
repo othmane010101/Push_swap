@@ -6,7 +6,7 @@
 /*   By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/23 14:03:54 by oerrachi          #+#    #+#             */
-/*   Updated: 2026/12/21 17:04:35 by oerrachi         ###   ########.fr       */
+/*   Updated: 2026/12/22 15:39:19 by oerrachi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,6 @@ void	sort_simple(t_ctx *c)
 		rotate_a_to_top(c, pos);
 		pb(c);
 	}
-	
 	while (c->b.size > 0)
 		pa(c);
 }
