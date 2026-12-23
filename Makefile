@@ -6,14 +6,14 @@
 #    By: oerrachi <oerrachi@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/09 10:43:10 by oerrachi          #+#    #+#              #
-#    Updated: 2026/12/16 08:23:44 by oerrachi         ###   ########.fr        #
+#    Updated: 2026/12/22 20:15:11 by oerrachi         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME      = push_swap
 BONUS     = checker
 CC        = cc
-SRC_FILE    = src
+SRC_FILE  = src
 CFLAGS    = -Wall -Wextra -Werror -I includes
 
 SRC = $(SRC_FILE)/main.c \
